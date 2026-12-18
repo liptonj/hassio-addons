@@ -4,7 +4,7 @@ FROM ${BUILD_FROM}
 ARG BUILD_ARCH
 ARG TARGETARCH
 ARG BUILD_VERSION
-ARG JGROK_VERSION=0.3.45
+ARG JGROK_VERSION=2026.12.5
 
 SHELL ["/bin/ash", "-o", "pipefail", "-c"]
 
@@ -16,11 +16,11 @@ RUN apk add --no-cache ca-certificates curl \
     && case "${release_arch}" in \
         amd64) \
           artifact_arch="amd64"; \
-          artifact_sha256="0b3e3ba1040b6286e818fb5dd0ea1779111e6b2d67983780dca359e1bb13e1d5" \
+          artifact_sha256="2c48cc3d2fbfa8aef2c17978c1becf43754fef122deb7b87c0f5814aa0d78f92" \
           ;; \
         aarch64|arm64) \
           artifact_arch="arm64"; \
-          artifact_sha256="877f9d97e9b76db80f2067843cc2100fc087d2f24ba876515306044fd8830037" \
+          artifact_sha256="93bbdb0de3decf9a3f29397ad57869788c58ac89738fd7ab7ab1bd49fd93d4d5" \
           ;; \
         *) \
           echo "Unsupported build architecture: ${release_arch}" >&2; \

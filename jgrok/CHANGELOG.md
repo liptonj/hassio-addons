@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.5
+
+- Bundle the signed JGROK 2026.12.5 Linux agent (lockstep YEAR.MONTH.COUNT versioning).
+- Adds native channel streams, QUIC/HTTP/2 carriers with WSS fallback, and HTTPS local services.
+
 ## 0.3.46
 
 - Publish Supervisor images as `ghcr.io/liptonj/jgrok-{arch}:0.3.46`.

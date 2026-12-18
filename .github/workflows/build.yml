@@ -170,7 +170,7 @@ jobs:
           build-args: |
             BUILD_ARCH=${{ matrix.hass_arch }}
             BUILD_VERSION=${{ steps.version.outputs.version }}
-            JGROK_VERSION=0.3.45
+            JGROK_VERSION=2026.12.5
           tags: |
             ${{ env.REGISTRY }}/${{ github.repository_owner }}/jgrok-${{ matrix.hass_arch }}:${{ steps.version.outputs.version }}
             ${{ env.REGISTRY }}/${{ github.repository_owner }}/jgrok-${{ matrix.hass_arch }}:latest
